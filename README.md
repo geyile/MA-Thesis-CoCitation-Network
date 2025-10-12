@@ -79,7 +79,7 @@ This step retrieves all authors and institutions from the referenced works and s
 ```bash
 python src/node.py
 ```
-Output:
+**Output:**
 ```
 author_nodes.csv
 institution_nodes.csv
@@ -90,7 +90,7 @@ This step builds the co-citation edges between authors and institutions:
 ```bash
 python src/edge.py
 ```
-Output:
+**Output:**
 ```
 author_edges.csv
 institution_edges.csv

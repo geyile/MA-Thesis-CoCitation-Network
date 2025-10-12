@@ -72,20 +72,27 @@ Each JSON file represents one work and its metadata, including citations and aut
 Install the required dependencies:
 ```bash
 pip install pandas requests
+```bash
 
 ### 2. Run the Node Extraction Script
 This step retrieves all authors and institutions from the referenced works and saves them as node lists:
 ```bash
 python src/node.py
+```bash
 Output:
+```
 author_nodes.csv
 institution_nodes.csv
+```
 
 ### 3. Run the Edge Construction Script
 This step builds the co-citation edges between authors and institutions:
 ```bash
 python src/edge.py
+```bash
 Output:
+```
 author_edges.csv
 institution_edges.csv
+```
 

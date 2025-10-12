@@ -2,7 +2,7 @@
 
 **Author:** Denggeyile Ao  
 **Affiliation:** University of Zurich, MA in Digital Linguistics  
-**Thesis:** *Automated Literature and NLP Pipeline for Renewable Energy–Biodiversity Trade-offs*  
+**Thesis:** *Mapping the Knowledge Structure of Renewable Energy and Biodiversity Research: A Multi-level Co-citation Network Analysis*  
 **Status:** Work in Progress  
 
 ---
